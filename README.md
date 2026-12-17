@@ -2,12 +2,12 @@
 > Ce README est mis à jour automatiquement
 > par GitHub Actions toutes les 6 heures !
 
-## Meteo actuelle - 16/12/2026 à 20:32 UTC
+## Meteo actuelle - 17/12/2026 à 03:50 UTC
 
 | Ville | Météo | Temp | Ressenti | Humidité | Vent |
 |-------|-------|------|----------|----------|------|
-| ☁️ Paris | Couvert | 7.7°C | 5.1°C | 87% | 14.8 km/h |
-| 🌧️ London | Pluie modérée | 7.2°C | 5.5°C | 94% | 9.3 km/h |
-| ☁️ New York | Couvert | 4.4°C | -2.2°C | 62% | 51.8 km/h |
-| ☁️ Tokyo | Nuageux | 8.3°C | 5.5°C | 76% | 18.5 km/h |
-| ☁️ Sydney | Nuageux | 23.0°C | 23.4°C | 76% | 9.3 km/h |
+| ☁️ Paris | Couvert | 10.0°C | 7.3°C | 87% | 20.4 km/h |
+| ☁️ London | Nuageux | 4.9°C | 2.7°C | 96% | 9.6 km/h |
+| ☀️ New York | Ciel dégagé | 4.2°C | -1.6°C | 54% | 38.9 km/h |
+| 🌧️ Tokyo | Pluie modérée | 6.8°C | 5.0°C | 94% | 9.3 km/h |
+| ☀️ Sydney | Ciel dégagé | 28.2°C | 30.3°C | 64% | 31.5 km/h |
