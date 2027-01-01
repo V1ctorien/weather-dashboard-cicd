@@ -2,12 +2,12 @@
 > Ce README est mis à jour automatiquement
 > par GitHub Actions toutes les 6 heures !
 
-## Meteo actuelle - 01/01/2027 à 14:07 UTC
+## Meteo actuelle - 01/01/2027 à 22:58 UTC
 
 | Ville | Météo | Temp | Ressenti | Humidité | Vent |
 |-------|-------|------|----------|----------|------|
-| 🌧️ Paris | Pluie modérée | 8.8°C | 4.5°C | 79% | 38.9 km/h |
-| 🌧️ London | Légère pluie | 2.9°C | -2.0°C | 93% | 24.1 km/h |
-| ☀️ New York | Ciel dégagé | 2.0°C | -2.8°C | 66% | 20.9 km/h |
-| ☀️ Tokyo | Ciel dégagé | 2.8°C | -3.4°C | 47% | 37.0 km/h |
-| ☁️ Sydney | Nuageux | 19.7°C | 19.6°C | 72% | 3.2 km/h |
+| ☁️ Paris | Partiellement nuageux | 3.9°C | 0.2°C | 85% | 16.7 km/h |
+| ☀️ London | Ciel dégagé | 1.5°C | -1.0°C | 92% | 8.1 km/h |
+| ☁️ New York | Couvert | 4.8°C | 3.1°C | 58% | 7.4 km/h |
+| ☁️ Tokyo | Peu nuageux | 4.3°C | -0.4°C | 49% | 25.9 km/h |
+| ☁️ Sydney | Couvert | 23.1°C | 23.1°C | 65% | 1.6 km/h |
